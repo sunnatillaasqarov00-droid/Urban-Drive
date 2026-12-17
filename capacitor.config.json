@@ -1,0 +1,6 @@
+{
+  "appId": "com.urbandrive.game",
+  "appName": "Urban Drive",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

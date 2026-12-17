@@ -1,0 +1,1 @@
+import { defineConfig } from 'vite';\nexport default defineConfig({base:'./', build:{target:'es2022'}});
